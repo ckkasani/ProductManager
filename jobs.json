@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T07:20:51.321Z",
+  "lastUpdated": "2026-11-30T21:00:03.900Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -46,29 +46,28 @@
       "status": "new"
     },
     {
-      "id": "gh-stripe-8204649",
-      "title": "Head of Product Sales, Payouts",
+      "id": "gh-stripe-8165265",
+      "title": "Staff Product Manager, Infrastructure",
       "company": "Stripe",
       "industry": "fintech",
       "stage": "Late",
-      "location": "SF, NYC",
-      "url": "https://stripe.com/jobs/search?gh_jid=8204649",
-      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>Stripe is investing in building out its Payouts product sales team to help prospects and customers move money globally with greater speed, flexibility, and control. Our growing footprint of Payouts products (Instant, Next day, Global payouts) and Currency Management Solutions (FX, MCS ) enable businesses to send funds to sellers, service providers, contractors, creators, claimants, customers, and other third-party recipients around the world, as well as better manager their cash flow and treasury operations.</p> <p>You will represent Stripe across our global markets exte",
-      "posted": "2026-11-19T12:12:26-05:00",
+      "location": "US-Seattle, US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
+      "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</span></p> <h3>About the team</h3> <p>The Infrastructure and Data Experiences Product Team (“IDX” for short) is responsible for ensuring that Stripe’s major engineering systems are meeting the needs of our customers - both internal teams and external users. We partner closely with Stripe’s CTO, Engineering leads and Product leads across Stripe to define technology vision, product capabilities, and roadmaps, while delivering reliable experiences for our customers</p> <h2>What you’ll do</h2> <p>As a Product Manager on the team, you'll work with Stripe tech leaders to:</p> <ul> <li>Grow the business through delightful user",
+      "posted": "2026-11-30T15:57:41-05:00",
       "source": "Greenhouse",
-      "department": "1642 Product Sales - MaaS",
+      "department": "8915 Core Tech Product Management",
       "match": 70,
       "reasons": [
         "Good skill match",
         "Senior-level title",
+        "Fresh posting",
         "Perfect domain fit"
       ],
       "tags": [
         "Fintech",
         "Payments",
-        "AI/ML",
-        "Platform",
-        "Banking"
+        "Platform"
       ],
       "status": "new"
     },
@@ -127,13 +126,13 @@
       "status": "new"
     },
     {
-      "id": "gh-stripe-8264005",
+      "id": "gh-stripe-8273741",
       "title": "Senior Staff Product Manager, Risk",
       "company": "Stripe",
       "industry": "fintech",
       "stage": "Late",
-      "location": "Dublin / London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8264005",
+      "location": "London / Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8273741",
       "description": "<h2 id=\"who-we-are\">Who we are</h2> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and create new business models. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing some of the most important work of your career. You can read more about the business we’re building and what we’re looking forward to in our annual letter.</p> <h3 id=\"about-the-team\">About the team</h3> <p>The Risk team builds trust, an essential ingredient for Stripe’s mission to increase the GDP of the internet. We make it possible for millions of businesses to access and use Stripe’s financial infrastructure while protecting our users, financial partners, and the broader ecosystem from harm.</p> <p>Risk sits at the center of our users’ and Stripe’s ability to grow safely. We help legitimate businesses access Stripe’s financial services, provide credit to creditwor",
       "posted": "2026-11-19T12:10:13-05:00",
       "source": "Greenhouse",
