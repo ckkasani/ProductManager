@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T17:57:32.242Z",
+  "lastUpdated": "2026-12-04T10:09:20.966Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -19,33 +19,6 @@
   "totalJobs": 19,
   "highMatchJobs": 0,
   "jobs": [
-    {
-      "id": "gh-stripe-7901987",
-      "title": "Staff Product Manager, Startup Products",
-      "company": "Stripe",
-      "industry": "fintech",
-      "stage": "Late",
-      "location": "NYC, Chicago, Seattle, San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=7901987",
-      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>The Startup Products team builds Stripe Atlas and other products that help founders start and run a company, from anywhere in the world. We believe that startups are one of the most effective ways to solve the world's problems, and we want to give founders a running start — and keep them running. We help founders form their company, raise capital, execute critical legal agreements, access the internet's best tools, and automate operations while feeling ambitious, smart, and assured. Our goal is to create more startups that get to product-market fit, fast.</p> <p>Our team",
-      "posted": "2026-12-02T13:24:00-05:00",
-      "source": "Greenhouse",
-      "department": "3710 Startup Product",
-      "match": 72,
-      "reasons": [
-        "Good skill match",
-        "Senior-level title",
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments",
-        "AI/ML",
-        "Platform"
-      ],
-      "status": "new"
-    },
     {
       "id": "gh-stripe-8422270",
       "title": "Staff Product Manager, Experimental Projects",
@@ -68,6 +41,33 @@
       "tags": [
         "Fintech",
         "Payments",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "gh-stripe-7901987",
+      "title": "Staff Product Manager, Startup Products",
+      "company": "Stripe",
+      "industry": "fintech",
+      "stage": "Late",
+      "location": "NYC, Chicago, Seattle, San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=7901987",
+      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>The Startup Products team builds Stripe Atlas and other products that help founders start and run a company, from anywhere in the world. We believe that startups are one of the most effective ways to solve the world's problems, and we want to give founders a running start — and keep them running. We help founders form their company, raise capital, execute critical legal agreements, access the internet's best tools, and automate operations while feeling ambitious, smart, and assured. Our goal is to create more startups that get to product-market fit, fast.</p> <p>Our team",
+      "posted": "2026-12-02T13:24:00-05:00",
+      "source": "Greenhouse",
+      "department": "3710 Startup Product",
+      "match": 70,
+      "reasons": [
+        "Good skill match",
+        "Senior-level title",
+        "Fresh posting",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Payments",
+        "AI/ML",
         "Platform"
       ],
       "status": "new"
@@ -129,32 +129,6 @@
       "status": "new"
     },
     {
-      "id": "gh-stripe-8165265",
-      "title": "Staff Product Manager, Infrastructure",
-      "company": "Stripe",
-      "industry": "fintech",
-      "stage": "Late",
-      "location": "US-Seattle, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
-      "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</span></p> <h3>About the team</h3> <p>The Infrastructure and Data Experiences Product Team (“IDX” for short) is responsible for ensuring that Stripe’s major engineering systems are meeting the needs of our customers - both internal teams and external users. We partner closely with Stripe’s CTO, Engineering leads and Product leads across Stripe to define technology vision, product capabilities, and roadmaps, while delivering reliable experiences for our customers</p> <h2>What you’ll do</h2> <p>As a Product Manager on the team, you'll work with Stripe tech leaders to:</p> <ul> <li>Grow the business through delightful user",
-      "posted": "2026-11-30T15:57:41-05:00",
-      "source": "Greenhouse",
-      "department": "8915 Core Tech Product Management",
-      "match": 68,
-      "reasons": [
-        "Good skill match",
-        "Senior-level title",
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments",
-        "Platform"
-      ],
-      "status": "new"
-    },
-    {
       "id": "gh-adyen-8396282",
       "title": "Principal Product Manager -  Data Foundations",
       "company": "Adyen",
@@ -207,13 +181,38 @@
       "status": "new"
     },
     {
-      "id": "gh-brex-8432702002",
+      "id": "gh-stripe-8165265",
+      "title": "Staff Product Manager, Infrastructure",
+      "company": "Stripe",
+      "industry": "fintech",
+      "stage": "Late",
+      "location": "US-Seattle, US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
+      "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</span></p> <h3>About the team</h3> <p>The Infrastructure and Data Experiences Product Team (“IDX” for short) is responsible for ensuring that Stripe’s major engineering systems are meeting the needs of our customers - both internal teams and external users. We partner closely with Stripe’s CTO, Engineering leads and Product leads across Stripe to define technology vision, product capabilities, and roadmaps, while delivering reliable experiences for our customers</p> <h2>What you’ll do</h2> <p>As a Product Manager on the team, you'll work with Stripe tech leaders to:</p> <ul> <li>Grow the business through delightful user",
+      "posted": "2026-11-30T15:57:41-05:00",
+      "source": "Greenhouse",
+      "department": "8915 Core Tech Product Management",
+      "match": 64,
+      "reasons": [
+        "Good skill match",
+        "Senior-level title",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Payments",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "gh-brex-8433764002",
       "title": "Staff Product Manager",
       "company": "Brex",
       "industry": "fintech",
       "stage": "D",
-      "location": "New York, New York, United States / Vancouver, British Columbia, Canada / Seattle, Washington, United States / San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8432702002?gh_jid=8432702002",
+      "location": "Vancouver, British Columbia, Canada / Seattle, Washington, United States / New York, New York, United States / San Francisco, California, United States",
+      "url": "https://www.brex.com/careers/8433764002?gh_jid=8433764002",
       "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p>The Product team is at the forefron",
       "posted": "2026-12-01T11:17:58-05:00",
       "source": "Greenhouse",
@@ -239,7 +238,7 @@
       "company": "Brex",
       "industry": "fintech",
       "stage": "D",
-      "location": "San Francisco, California, United States / New York, New York, United States / Seattle, Washington, United States / Vancouver, British Columbia, Canada",
+      "location": "San Francisco, California, United States / Seattle, Washington, United States / New York, New York, United States / Vancouver, British Columbia, Canada",
       "url": "https://www.brex.com/careers/8436527002?gh_jid=8436527002",
       "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p>The Product team is at the forefron",
       "posted": "2026-12-01T11:17:58-05:00",
@@ -339,26 +338,27 @@
       "status": "new"
     },
     {
-      "id": "gh-stripe-8234705",
-      "title": "Staff Product Manager, Ecosystem ",
-      "company": "Stripe",
+      "id": "gh-coinbase-8351170",
+      "title": "Senior Product Manager, Payments",
+      "company": "Coinbase",
       "industry": "fintech",
-      "stage": "Late",
-      "location": "US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8234705",
-      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to ambitious startups—use Stripe to accept payments, grow revenue, and create new business opportunities. Our mission is to increase the GDP of the internet.</p> <h3><strong>About the team</strong></h3> <p>Stripe’s ecosystem enables third-party developers and technology partners to extend products such as Payments, Billing, Tax, Checkout, and Workflows. The Ecosystem team builds the Stripe Apps Marketplace and the distribution, platform, and incentive systems that connect businesses with valuable third-party solutions.</p> <p>Our goal is to create a compounding ecosystem: better distribution generates merchant demand and stronger partner returns; those returns attract more high-quality apps; and those apps broaden Stripe’s product fit and value to users.</p> <h2><strong>What you’ll do</strong></h2> <p>We’re looking for an Ecosystem Product Lead to own the strategy, roadmap, and outcomes for Stripe’s third-party app ecosystem, including the Stripe Apps Marketplace.</p> <p>You will lead ",
-      "posted": "2026-11-19T15:55:34-05:00",
+      "stage": "Public",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170",
+      "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchainutm_source=coinbase\" target=\"_blank\">Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.</p> <div id=\"fortidlp-input-element-parent\"></div></div><p>As a Senior Product Manager on the Payments Platform team within the<a href=\"https://www.coinbase.com/careers/product-groups\"> Platform</a> product group, you'll own how customers add and use bank accounts, cards, and digital wallets on Coinbase. Payments Platform builds a",
+      "posted": "2026-12-03T14:17:01-05:00",
       "source": "Greenhouse",
-      "department": "8571 Ecosystem Product",
-      "match": 61,
+      "department": "Product",
+      "match": 62,
       "reasons": [
-        "Good skill match",
-        "Senior-level title",
+        "Fresh posting",
         "Perfect domain fit"
       ],
       "tags": [
         "Fintech",
         "Payments",
+        "Cards",
+        "AI/ML",
         "Platform"
       ],
       "status": "new"
@@ -395,7 +395,7 @@
       "company": "Brex",
       "industry": "fintech",
       "stage": "D",
-      "location": "New York, New York, United States / Seattle, Washington, United States / San Francisco, California, United States",
+      "location": "New York, New York, United States / San Francisco, California, United States / Seattle, Washington, United States",
       "url": "https://www.brex.com/careers/8959595002?gh_jid=8959595002",
       "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><h3><strong>Product at Brex</strong></h3> <p>The Product team is at the forefr",
       "posted": "2026-12-01T11:18:07-05:00",
@@ -416,15 +416,15 @@
       "status": "new"
     },
     {
-      "id": "gh-brex-8967971002",
+      "id": "gh-brex-8967972002",
       "title": "Senior Product Manager, Travel",
       "company": "Brex",
       "industry": "fintech",
       "stage": "D",
-      "location": "Seattle, Washington, United States / San Francisco, California, United States / New York, New York, United States",
-      "url": "https://www.brex.com/careers/8967971002?gh_jid=8967971002",
+      "location": "New York, New York, United States / San Francisco, California, United States / Seattle, Washington, United States",
+      "url": "https://www.brex.com/careers/8967972002?gh_jid=8967972002",
       "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><h3><strong>Product at Brex</strong></h3> <p></p> <p>The Product team is at th",
-      "posted": "2026-12-01T20:34:10-05:00",
+      "posted": "2026-12-01T20:34:32-05:00",
       "source": "Greenhouse",
       "department": "Product",
       "match": 61,
@@ -467,13 +467,13 @@
       "status": "new"
     },
     {
-      "id": "gh-affirm-7773693003",
+      "id": "gh-affirm-7773691003",
       "title": "Senior Product Manager, Credit & Pricing",
       "company": "Affirm",
       "industry": "fintech",
       "stage": "Public",
-      "location": "Remote Canada / Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7773693003",
+      "location": "Remote US / Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7773691003",
       "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice=\"1 1 []\"><strong>About The Role</strong></p> <p>As a Senior Product Manager on Affirm’s Credit Pricing team, you’ll build products that help merchants turn flexible payments into measurable business growth. You’ll own the strategy for merchant pricing products and the platform capabilities behind them, helping businesses offer compelling financing, improve conversion, and generate incremental sales, while balancing merchant payment acceptance costs with sustainable economics for Affirm.</p> <p>This role combines B2B product leadership with consumer product intuition. You’ll work directly with commercial teams and merchants to understand their growth objectives and economics, translate complex pricing capabilities into intuitive products, and bring new solutions to market. You’ll also partner across teams to connect pricing with how consumers discover and choose financing, while shaping future opportunities across targeted offers, incentives, and adver",
       "posted": "2026-12-01T14:26:48-05:00",
       "source": "Greenhouse",
