@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:03:18.284Z",
+  "lastUpdated": "2026-12-06T22:41:58.810Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -60,32 +60,6 @@
       "reasons": [
         "Good skill match",
         "Senior-level title",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments",
-        "AI/ML",
-        "Platform"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "gh-adyen-8396282",
-      "title": "Principal Product Manager -  Data Foundations",
-      "company": "Adyen",
-      "industry": "fintech",
-      "stage": "Public",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
-      "description": "<h4><strong>This is Adyen</strong></h4> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</span></p> <h4><strong>The role</strong></h4> <p>Adyen runs payments, data, and financial products for businesses like Meta, Uber, HM, and Microsoft, all on one platform. For two decades, that platform has recorded every transaction across every product we run. No one else holds that record, and no one can copy it.</p> <p>The next step is to make it work as one: data that any engineer, analyst, or AI model can find, trust, and combine without asking firs",
-      "posted": "2026-12-03T08:51:44-05:00",
-      "source": "Greenhouse",
-      "department": "Product Management",
-      "match": 66,
-      "reasons": [
-        "Senior-level title",
-        "Fresh posting",
         "Perfect domain fit"
       ],
       "tags": [
@@ -171,6 +145,31 @@
       "tags": [
         "Fintech",
         "Payments",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "gh-adyen-8396282",
+      "title": "Principal Product Manager -  Data Foundations",
+      "company": "Adyen",
+      "industry": "fintech",
+      "stage": "Public",
+      "location": "Amsterdam",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
+      "description": "<h4><strong>This is Adyen</strong></h4> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</span></p> <h4><strong>The role</strong></h4> <p>Adyen runs payments, data, and financial products for businesses like Meta, Uber, HM, and Microsoft, all on one platform. For two decades, that platform has recorded every transaction across every product we run. No one else holds that record, and no one can copy it.</p> <p>The next step is to make it work as one: data that any engineer, analyst, or AI model can find, trust, and combine without asking firs",
+      "posted": "2026-12-03T08:51:44-05:00",
+      "source": "Greenhouse",
+      "department": "Product Management",
+      "match": 62,
+      "reasons": [
+        "Senior-level title",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Payments",
+        "AI/ML",
         "Platform"
       ],
       "status": "new"
