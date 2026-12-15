@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T06:12:58.568Z",
+  "lastUpdated": "2026-12-15T04:44:29.950Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -11,12 +11,12 @@
     ]
   },
   "sourceStats": {
-    "greenhouse": 16,
+    "greenhouse": 17,
     "lever": 0,
     "workday": 0,
     "duckduckgo": 0
   },
-  "totalJobs": 14,
+  "totalJobs": 15,
   "highMatchJobs": 0,
   "jobs": [
     {
@@ -27,11 +27,11 @@
       "stage": "Late",
       "location": "Chicago, IL, USA; San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002",
-      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <h2><strong>In this role, you can expect to:</strong></h2> <ul> <li>Own the multi-year product",
-      "posted": "2026-12-11T18:17:46-05:00",
+      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <p>The base salary for this role depends on the position location:</p> <ul> <li>San Francisco,",
+      "posted": "2026-12-14T12:46:54-05:00",
       "source": "Greenhouse",
       "department": "Lending Product",
-      "match": 78,
+      "match": 80,
       "reasons": [
         "Strong skill alignment",
         "Senior-level title",
@@ -70,6 +70,33 @@
         "Cards",
         "Fraud",
         "AI/ML"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "gh-adyen-8476636",
+      "title": "Senior Product Manager - Risk Capabilities Engine",
+      "company": "Adyen",
+      "industry": "fintech",
+      "stage": "Public",
+      "location": "Amsterdam",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636",
+      "description": "<p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</span></p> <p><span style=\"font-weight: 400;\"><strong>The opportunity:</strong></span></p> <p data-lfile-copied-in=\"7051d4e9\" data-lfile-drawn-in=\"7051d4e9\" data-lfile-clip=\"e1dae26d6203225a90464931ca96bdd0\" data-pm-slice=\"1 3 []\">Every time an Adyen customer wants to accept a payment, send a payout, issue a card or open a bank account, a single question gets answered: are they allowed to? The Capabilities Engine is the platform that answers it. It brings ",
+      "posted": "2026-12-14T03:42:38-05:00",
+      "source": "Greenhouse",
+      "department": "Product Management",
+      "match": 68,
+      "reasons": [
+        "Good skill match",
+        "Fresh posting",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Payments",
+        "Cards",
+        "Fraud",
+        "Platform"
       ],
       "status": "new"
     },
@@ -235,7 +262,7 @@
       "company": "Brex",
       "industry": "fintech",
       "stage": "D",
-      "location": "New York, New York, United States / Seattle, Washington, United States / San Francisco, California, United States",
+      "location": "New York, New York, United States / San Francisco, California, United States / Seattle, Washington, United States",
       "url": "https://www.brex.com/careers/8980176002?gh_jid=8980176002",
       "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p></p> <p>The Product team is at the ",
       "posted": "2026-12-10T17:07:42-05:00",
@@ -332,27 +359,27 @@
       "status": "new"
     },
     {
-      "id": "gh-stripe-8165265",
-      "title": "Staff Product Manager, Infrastructure",
-      "company": "Stripe",
+      "id": "gh-coinbase-8360386",
+      "title": "Senior Product Manager, Payments & TRUST Network ",
+      "company": "Coinbase",
       "industry": "fintech",
-      "stage": "Late",
-      "location": "US-Seattle, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8165265",
-      "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</span></p> <h3>About the team</h3> <p>The Infrastructure and Data Experiences Product Team (“IDX” for short) is responsible for ensuring that Stripe’s major engineering systems are meeting the needs of our customers - both internal teams and external users. We partner closely with Stripe’s CTO, Engineering leads and Product leads across Stripe to define technology vision, product capabilities, and roadmaps, while delivering reliable experiences for our customers</p> <h2>What you’ll do</h2> <p>As a Product Manager on the team, you'll work with Stripe tech leaders to:</p> <ul> <li>Grow the business through delightful user",
-      "posted": "2026-11-30T15:57:41-05:00",
+      "stage": "Public",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
+      "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchainutm_source=coinbase\" target=\"_blank\">Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.</p> <div id=\"fortidlp-input-element-parent\"></div></div><div class=\"md-block\"> <p>When crypto moves between exchanges, regulators in most major markets require that customer information travels with the transaction — the same idea as a bank wire. That's the Travel Rule, and Coinbase built TRUST (Travel Rule Universal Solution Tech",
+      "posted": "2026-12-14T12:24:50-05:00",
       "source": "Greenhouse",
-      "department": "8915 Core Tech Product Management",
-      "match": 61,
+      "department": "Product",
+      "match": 60,
       "reasons": [
-        "Good skill match",
-        "Senior-level title",
+        "Fresh posting",
         "Perfect domain fit"
       ],
       "tags": [
         "Fintech",
         "Payments",
-        "Platform"
+        "AI/ML",
+        "Banking"
       ],
       "status": "new"
     },
