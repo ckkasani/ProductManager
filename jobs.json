@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T14:57:36.258Z",
+  "lastUpdated": "2026-12-17T20:24:21.794Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -11,42 +11,14 @@
     ]
   },
   "sourceStats": {
-    "greenhouse": 33,
+    "greenhouse": 31,
     "lever": 0,
     "workday": 0,
     "duckduckgo": 0
   },
-  "totalJobs": 30,
+  "totalJobs": 28,
   "highMatchJobs": 0,
   "jobs": [
-    {
-      "id": "gh-chime-8984282002",
-      "title": "Principal Product Manager, Underwriting & Credit Decisioning",
-      "company": "Chime",
-      "industry": "fintech",
-      "stage": "Late",
-      "location": "Chicago, IL, USA; San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002",
-      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <p>The base salary for this role depends on the position location:</p> <ul> <li>San Francisco,",
-      "posted": "2026-12-14T12:46:54-05:00",
-      "source": "Greenhouse",
-      "department": "Lending Product",
-      "match": 78,
-      "reasons": [
-        "Strong skill alignment",
-        "Senior-level title",
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Lending",
-        "Fraud",
-        "Compliance",
-        "Platform"
-      ],
-      "status": "new"
-    },
     {
       "id": "gh-stripe-8331852",
       "title": "Staff Product Manager, Risk",
@@ -103,13 +75,13 @@
       "status": "new"
     },
     {
-      "id": "gh-stripe-8273741",
+      "id": "gh-stripe-8264005",
       "title": "Senior Staff Product Manager, Risk",
       "company": "Stripe",
       "industry": "fintech",
       "stage": "Late",
-      "location": "London / Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8273741",
+      "location": "Dublin / London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8264005",
       "description": "<h2 id=\"who-we-are\">Who we are</h2> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and create new business models. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing some of the most important work of your career. You can read more about the business we’re building and what we’re looking forward to in our annual letter.</p> <h3 id=\"about-the-team\">About the team</h3> <p>The Risk team builds trust, an essential ingredient for Stripe’s mission to increase the GDP of the internet. We make it possible for millions of businesses to access and use Stripe’s financial infrastructure while protecting our users, financial partners, and the broader ecosystem from harm.</p> <p>Risk sits at the center of our users’ and Stripe’s ability to grow safely. We help legitimate businesses access Stripe’s financial services, provide credit to creditwor",
       "posted": "2026-12-15T17:30:25-05:00",
       "source": "Greenhouse",
@@ -185,6 +157,33 @@
       "status": "new"
     },
     {
+      "id": "gh-chime-8984282002",
+      "title": "Principal Product Manager, Underwriting & Credit Decisioning",
+      "company": "Chime",
+      "industry": "fintech",
+      "stage": "Late",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002",
+      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <p>The base salary for this role depends on the position location:</p> <ul> <li>San Francisco,",
+      "posted": "2026-12-14T12:46:54-05:00",
+      "source": "Greenhouse",
+      "department": "Lending Product",
+      "match": 74,
+      "reasons": [
+        "Strong skill alignment",
+        "Senior-level title",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Lending",
+        "Fraud",
+        "Compliance",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
       "id": "gh-adyen-8303418",
       "title": "Senior Product Manager, Capital",
       "company": "Adyen",
@@ -221,33 +220,6 @@
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8018202",
       "description": "<h2>This is Adyen</h2> <p>Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</p> <p>For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</p> <h3>Senior Product Manager, Issuing</h3> <p>We have a massive opportunity ahead of us – to scale Adyen’s financial products by 10x, ushering in the next phase of growth for the company. Adyen has built a Financial OS spanning Issuing, Banking, and Capital, powered by our unified global platform, banking licenses, and dynamic identity data.<br><br>We are looking for a Senior Product Manager to help scale Issuing, which will be foundational for Adyen’s next generation Financial Products. The Issuing team is on a mission to enable business",
       "posted": "2026-12-17T07:42:36-05:00",
-      "source": "Greenhouse",
-      "department": "Product Management",
-      "match": 72,
-      "reasons": [
-        "Good skill match",
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments",
-        "Cards",
-        "Platform",
-        "Banking"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "gh-adyen-8045868",
-      "title": "Senior Product Manager - Split Payments",
-      "company": "Adyen",
-      "industry": "fintech",
-      "stage": "Public",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8045868",
-      "description": "<p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</span></p> <p><strong>Senior Product Manager, Split Payments</strong></p> <p>Adyen is a truly global company that processes billions in payments annually. Adyen’s value goes beyond Ecommerce and In-Person payments with a broad offering of embedded payments and financial services like issuing, bank accounts and capital; facilitated by Adyen’s global Banking licenses. Behind every platform transaction is a critical need to dynamically automate fund distribut",
-      "posted": "2026-12-17T07:42:37-05:00",
       "source": "Greenhouse",
       "department": "Product Management",
       "match": 72,
@@ -688,30 +660,6 @@
       "status": "new"
     },
     {
-      "id": "gh-adyen-8312348",
-      "title": "Group Product Manager, Revenue Platform",
-      "company": "Adyen",
-      "industry": "fintech",
-      "stage": "Public",
-      "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8312348",
-      "description": "<p></p> <p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</span></p> <h2></h2> <h2><strong>Group Product Manager, Revenue Platform</strong></h2> <h4><strong>The Opportunity</strong></h4> <p>Adyen is a full-stack payment processor and licensed global bank, serving many of the world’s largest enterprises across more than 250 payment methods and dozens of markets. One of the reasons they choose us is how we charge them. Our Interchange++ model shows interchange, scheme fees and Adyen’s own markup as separate",
-      "posted": "2026-12-17T07:42:46-05:00",
-      "source": "Greenhouse",
-      "department": "Product Management",
-      "match": 66,
-      "reasons": [
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments",
-        "Platform"
-      ],
-      "status": "new"
-    },
-    {
       "id": "gh-stripe-8124304",
       "title": "Staff Product Manager, Stripe Tax",
       "company": "Stripe",
@@ -737,15 +685,15 @@
       "status": "new"
     },
     {
-      "id": "gh-brex-8980175002",
+      "id": "gh-brex-8980173002",
       "title": "Staff Product Manager, Growth (Onboarding & Credit)",
       "company": "Brex",
       "industry": "fintech",
       "stage": "D",
-      "location": "Seattle, Washington, United States / New York, New York, United States / San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
+      "location": "San Francisco, California, United States / New York, New York, United States / Seattle, Washington, United States",
+      "url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
       "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p></p> <p>The Product team is at the ",
-      "posted": "2026-12-10T17:07:17-05:00",
+      "posted": "2026-12-10T17:06:58-05:00",
       "source": "Greenhouse",
       "department": "Product",
       "match": 62,
