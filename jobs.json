@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T20:24:21.794Z",
+  "lastUpdated": "2026-12-18T04:44:43.711Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -11,14 +11,42 @@
     ]
   },
   "sourceStats": {
-    "greenhouse": 31,
+    "greenhouse": 28,
     "lever": 0,
     "workday": 0,
     "duckduckgo": 0
   },
-  "totalJobs": 28,
+  "totalJobs": 27,
   "highMatchJobs": 0,
   "jobs": [
+    {
+      "id": "gh-chime-8984282002",
+      "title": "Principal Product Manager, Underwriting & Credit Decisioning",
+      "company": "Chime",
+      "industry": "fintech",
+      "stage": "Late",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002",
+      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <p>The base salary for this role depends on the position location:</p> <ul> <li>San Francisco,",
+      "posted": "2026-12-17T19:24:44-05:00",
+      "source": "Greenhouse",
+      "department": "Lending Product",
+      "match": 80,
+      "reasons": [
+        "Strong skill alignment",
+        "Senior-level title",
+        "Fresh posting",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Lending",
+        "Fraud",
+        "Compliance",
+        "Platform"
+      ],
+      "status": "new"
+    },
     {
       "id": "gh-stripe-8331852",
       "title": "Staff Product Manager, Risk",
@@ -151,33 +179,6 @@
       "tags": [
         "Fintech",
         "Payments",
-        "Compliance",
-        "Platform"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "gh-chime-8984282002",
-      "title": "Principal Product Manager, Underwriting & Credit Decisioning",
-      "company": "Chime",
-      "industry": "fintech",
-      "stage": "Late",
-      "location": "Chicago, IL, USA; San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002",
-      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <p>The base salary for this role depends on the position location:</p> <ul> <li>San Francisco,",
-      "posted": "2026-12-14T12:46:54-05:00",
-      "source": "Greenhouse",
-      "department": "Lending Product",
-      "match": 74,
-      "reasons": [
-        "Strong skill alignment",
-        "Senior-level title",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Lending",
-        "Fraud",
         "Compliance",
         "Platform"
       ],
@@ -680,32 +681,6 @@
       "tags": [
         "Fintech",
         "Payments",
-        "Platform"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "gh-brex-8980173002",
-      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-      "company": "Brex",
-      "industry": "fintech",
-      "stage": "D",
-      "location": "San Francisco, California, United States / New York, New York, United States / Seattle, Washington, United States",
-      "url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
-      "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p></p> <p>The Product team is at the ",
-      "posted": "2026-12-10T17:06:58-05:00",
-      "source": "Greenhouse",
-      "department": "Product",
-      "match": 62,
-      "reasons": [
-        "Senior-level title",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Lending",
-        "Cards",
-        "AI/ML",
         "Platform"
       ],
       "status": "new"
