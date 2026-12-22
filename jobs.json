@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T17:43:26.232Z",
+  "lastUpdated": "2026-12-22T02:00:17.808Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -11,12 +11,12 @@
     ]
   },
   "sourceStats": {
-    "greenhouse": 27,
+    "greenhouse": 28,
     "lever": 0,
     "workday": 0,
     "duckduckgo": 0
   },
-  "totalJobs": 24,
+  "totalJobs": 25,
   "highMatchJobs": 0,
   "jobs": [
     {
@@ -97,34 +97,6 @@
         "Cards",
         "Platform",
         "Banking"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "gh-affirm-8237469003",
-      "title": "Staff Product Manager, Open Banking",
-      "company": "Affirm",
-      "industry": "fintech",
-      "stage": "Public",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003",
-      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><strong>About the Product team </strong><br>The Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision.<br><br><strong>About the role</strong><br><span style=\"color: #000000;\">Open Banking at Affirm powers access to financial data used in credit, risk, and payments. As a Staff Product Manager, you will create experiences and own the platform that helps customers connect and leverage their financial data to enrich their experience across Affirm. This is a highly cross-functional role at the intersection of Product, Engineering, Analytics, Risk, Finance, Desi",
-      "posted": "2026-12-18T14:12:18-05:00",
-      "source": "Greenhouse",
-      "department": "Financial Platforms Product",
-      "match": 71,
-      "reasons": [
-        "Good skill match",
-        "Senior-level title",
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments",
-        "Lending",
-        "Fraud",
-        "Platform"
       ],
       "status": "new"
     },
@@ -335,6 +307,33 @@
       "status": "new"
     },
     {
+      "id": "gh-affirm-8237469003",
+      "title": "Staff Product Manager, Open Banking",
+      "company": "Affirm",
+      "industry": "fintech",
+      "stage": "Public",
+      "location": "Remote US",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003",
+      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><strong>About the Product team </strong><br>The Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision.<br><br><strong>About the role</strong><br><span style=\"color: #000000;\">Open Banking at Affirm powers access to financial data used in credit, risk, and payments. As a Staff Product Manager, you will create experiences and own the platform that helps customers connect and leverage their financial data to enrich their experience across Affirm. This is a highly cross-functional role at the intersection of Product, Engineering, Analytics, Risk, Finance, Desi",
+      "posted": "2026-12-18T14:12:18-05:00",
+      "source": "Greenhouse",
+      "department": "Financial Platforms Product",
+      "match": 67,
+      "reasons": [
+        "Good skill match",
+        "Senior-level title",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Payments",
+        "Lending",
+        "Fraud",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
       "id": "gh-stripe-8422270",
       "title": "Staff Product Manager, Experimental Projects",
       "company": "Stripe",
@@ -380,33 +379,6 @@
       "tags": [
         "Fintech",
         "Payments",
-        "AI/ML",
-        "Platform"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "gh-brex-8980176002",
-      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-      "company": "Brex",
-      "industry": "fintech",
-      "stage": "D",
-      "location": "New York, New York, United States / Seattle, Washington, United States / San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8980176002?gh_jid=8980176002",
-      "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p>The Product team is at the forefron",
-      "posted": "2026-12-18T14:51:29-05:00",
-      "source": "Greenhouse",
-      "department": "Product",
-      "match": 66,
-      "reasons": [
-        "Senior-level title",
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Lending",
-        "Cards",
         "AI/ML",
         "Platform"
       ],
@@ -617,6 +589,32 @@
       "status": "new"
     },
     {
+      "id": "gh-brex-8980175002",
+      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+      "company": "Brex",
+      "industry": "fintech",
+      "stage": "D",
+      "location": "Seattle, Washington, United States / San Francisco, California, United States / New York, New York, United States",
+      "url": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
+      "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p> <p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Product at Brex</strong></p> <p>The Product team is at the forefron",
+      "posted": "2026-12-18T14:51:05-05:00",
+      "source": "Greenhouse",
+      "department": "Product",
+      "match": 62,
+      "reasons": [
+        "Senior-level title",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Lending",
+        "Cards",
+        "AI/ML",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
       "id": "gh-adyen-8161148",
       "title": "Principal Product Manager, AI-Native Merchant Experiences",
       "company": "Adyen",
@@ -631,6 +629,31 @@
       "match": 62,
       "reasons": [
         "Senior-level title",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Payments",
+        "AI/ML",
+        "Platform"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "gh-adyen-8245563",
+      "title": "Senior Product Manager, Uplift",
+      "company": "Adyen",
+      "industry": "fintech",
+      "stage": "Public",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8245563",
+      "description": "<h2><strong>This is Adyen</strong></h2> <p>Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, OpenAI, HM, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.</p> <p>For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</p> <h3><strong>Senior Product Manager, Uplift</strong></h3> <p>As a Senior Product Manager on the Uplift team, you will own the products that use AI and Machine learning to make the best decision for every payment, helping merchants win more approvals at lower cost. You will scope, design and launch features that improve payment outcomes across our intelligence platform.</p> <p>You will build solutions for the most sophisticated enterprise merchants and platforms, drawing on the scale of Adyen.You will work closely",
+      "posted": "2026-12-21T19:21:35-05:00",
+      "source": "Greenhouse",
+      "department": "Product Management",
+      "match": 62,
+      "reasons": [
+        "Fresh posting",
         "Perfect domain fit"
       ],
       "tags": [
