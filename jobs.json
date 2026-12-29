@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T12:09:22.262Z",
+  "lastUpdated": "2026-12-29T22:04:21.609Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -490,31 +490,6 @@
       "status": "new"
     },
     {
-      "id": "gh-affirm-8240896003",
-      "title": "Senior Product Manager",
-      "company": "Affirm",
-      "industry": "fintech",
-      "stage": "Public",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8240896003",
-      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><span style=\"color: #000000;\">Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. Our mission to deliver honest financial products that improve lives extends beyond borders. Consumers across the globe need safe, transparent financing. Our retail partners need Affirm to be there for them, wherever that might be. To help achieve this vision, we are expanding our product lines and becoming a global company.</span></p> <p><span style=\"color: #000000;\">The International product team is responsible for building and scaling Affirm’s products and experiences across international markets. This role focuses on direct-to-consumer products and card issuing. You’ll help consumers find places to shop in the Affirm app and use a virtual card to pay over time, even when Affirm isn’t offered at checkout.</span></p> <p><span style=\"color: #000000;\">As a Senior Pro",
-      "posted": "2026-12-28T09:19:27-05:00",
-      "source": "Greenhouse",
-      "department": "Product Marketing",
-      "match": 62,
-      "reasons": [
-        "Fresh posting",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Lending",
-        "Cards",
-        "AI/ML"
-      ],
-      "status": "new"
-    },
-    {
       "id": "gh-adyen-8161148",
       "title": "Principal Product Manager, AI-Native Merchant Experiences",
       "company": "Adyen",
@@ -688,6 +663,31 @@
         "Payments",
         "AI/ML",
         "Platform"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "gh-affirm-8240896003",
+      "title": "Senior Product Manager",
+      "company": "Affirm",
+      "industry": "fintech",
+      "stage": "Public",
+      "location": "Remote UK",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8240896003",
+      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><span style=\"color: #000000;\">Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. Our mission to deliver honest financial products that improve lives extends beyond borders. Consumers across the globe need safe, transparent financing. Our retail partners need Affirm to be there for them, wherever that might be. To help achieve this vision, we are expanding our product lines and becoming a global company.</span></p> <p><span style=\"color: #000000;\">The International product team is responsible for building and scaling Affirm’s products and experiences across international markets. This role focuses on direct-to-consumer products and card issuing. You’ll help consumers find places to shop in the Affirm app and use a virtual card to pay over time, even when Affirm isn’t offered at checkout.</span></p> <p><span style=\"color: #000000;\">As a Senior Pro",
+      "posted": "2026-12-28T09:19:27-05:00",
+      "source": "Greenhouse",
+      "department": "Product Marketing",
+      "match": 60,
+      "reasons": [
+        "Fresh posting",
+        "Perfect domain fit"
+      ],
+      "tags": [
+        "Fintech",
+        "Lending",
+        "Cards",
+        "AI/ML"
       ],
       "status": "new"
     }
