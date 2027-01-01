@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T16:08:48.121Z",
+  "lastUpdated": "2027-01-01T01:17:41.636Z",
   "config": {
     "daysBack": 14,
     "minScore": 60,
@@ -11,41 +11,14 @@
     ]
   },
   "sourceStats": {
-    "greenhouse": 8,
+    "greenhouse": 7,
     "lever": 0,
     "workday": 0,
     "duckduckgo": 0
   },
-  "totalJobs": 8,
+  "totalJobs": 7,
   "highMatchJobs": 0,
   "jobs": [
-    {
-      "id": "gh-chime-8984282002",
-      "title": "Principal Product Manager, Underwriting & Credit Decisioning",
-      "company": "Chime",
-      "industry": "fintech",
-      "stage": "Late",
-      "location": "Chicago, IL, USA; San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002",
-      "description": "<h2><strong>About the role</strong></h2> <p>We're looking for a Principal Product Manager to shape the future of underwriting and credit decisioning at Chime. You'll own the product vision, strategy, and roadmap for the foundational capabilities that determine how we evaluate creditworthiness, establish eligibility, and make intelligent credit decisions at scale.</p> <p>In this role, you'll build a flexible, scalable underwriting platform that enables Chime to expand access to credit, launch new lending products, and deliver better financial outcomes for our members while responsibly managing risk.</p> <p>You'll work at the intersection of product, engineering, credit risk, data science, and compliance, translating complex credit policies and risk models into reliable, configurable product capabilities. You will also navigate how to incorporate external data signals from vendors into Chime’s rich internal data.</p> <p>This is a highly strategic and technical individual contributor role with broad cross-functional influence and the opportunity to shape Chime's growing credit ecosystem.</p> <p>The base salary for this role depends on the position location:</p> <ul> <li>San Francisco,",
-      "posted": "2026-12-17T19:24:44-05:00",
-      "source": "Greenhouse",
-      "department": "Lending Product",
-      "match": 71,
-      "reasons": [
-        "Strong skill alignment",
-        "Senior-level title",
-        "Perfect domain fit"
-      ],
-      "tags": [
-        "Fintech",
-        "Lending",
-        "Fraud",
-        "Compliance",
-        "Platform"
-      ],
-      "status": "new"
-    },
     {
       "id": "gh-affirm-8237469003",
       "title": "Staff Product Manager, Open Banking",
